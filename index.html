@@ -253,6 +253,7 @@ setInterval(()=>{const d=now().date;if(d!==today){if(sel===today){sel=d;ym=clamp
 tick();
 setInterval(tick,1000);
 document.addEventListener("visibilitychange",tick);
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
 </body>
 </html>
